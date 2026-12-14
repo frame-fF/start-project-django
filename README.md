@@ -36,6 +36,8 @@ uv add --dev ruff
 uv run ruff check --fix
 uv run ruff format
 
+uv run ruff check --fix --unsafe-fixes
+
 เพิ่มใส่ pyproject.toml
 
 [tool.ruff.lint]
